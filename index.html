@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신선한 과일 시장 - Fresh Fruit Market</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-apple-alt"></i>
+                    <span>Fresh Market</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">홈</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">소개</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#products" class="nav-link">상품</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#gallery" class="nav-link">갤러리</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">연락처</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">신선한 과일의 향기</h1>
+            <p class="hero-subtitle">매일 아침 직접 선별한 최고급 과일을 만나보세요</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">상품 보기</a>
+                <a href="#about" class="btn btn-secondary">더 알아보기</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="fruit-bowl">
+                <i class="fas fa-apple-alt fruit-icon apple"></i>
+                <i class="fas fa-lemon fruit-icon lemon"></i>
+                <i class="fas fa-grape fruit-icon grape"></i>
+                <i class="fas fa-cherry fruit-icon cherry"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">우리 시장을 소개합니다</h2>
+                <p class="section-subtitle">30년 전통의 신뢰할 수 있는 과일 시장</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>신선함이 다른 이유</h3>
+                    <p>우리는 매일 새벽 농산물 도매시장에서 직접 선별한 최고급 과일만을 판매합니다. 
+                    오랜 경험과 노하우로 고객에게 최상의 품질을 보장합니다.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 매일 새벽 직접 선별</li>
+                        <li><i class="fas fa-check"></i> 친환경 재배 과일</li>
+                        <li><i class="fas fa-check"></i> 합리적인 가격</li>
+                        <li><i class="fas fa-check"></i> 신선도 보장</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">년 경력</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">만족 고객</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">과일 종류</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">인기 상품</h2>
+                <p class="section-subtitle">고객들이 가장 사랑하는 과일들</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="fruit-icon-fallback apple-icon">🍎</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>사과</h3>
+                        <p>아삭하고 달콤한 국내산 사과</p>
+                        <div class="product-price">₩8,000/kg</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="fruit-icon-fallback lemon-icon">🍋</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>레몬</h3>
+                        <p>비타민C가 풍부한 신선한 레몬</p>
+                        <div class="product-price">₩3,000/봉지</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="fruit-icon-fallback grape-icon">🍇</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>포도</h3>
+                        <p>달콤하고 씹는 맛이 좋은 포도</p>
+                        <div class="product-price">₩12,000/kg</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="fruit-icon-fallback cherry-icon">🍒</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>체리</h3>
+                        <p>진한 빨간색의 달콤한 체리</p>
+                        <div class="product-price">₩15,000/kg</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="fruit-icon-fallback banana-icon">🍌</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>바나나</h3>
+                        <p>부드럽고 달콤한 바나나</p>
+                        <div class="product-price">₩4,000/송이</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="fruit-icon-fallback orange-icon">🍊</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>오렌지</h3>
+                        <p>주스용으로 좋은 신선한 오렌지</p>
+                        <div class="product-price">₩6,000/kg</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">시장 둘러보기</h2>
+                <p class="section-subtitle">우리 시장의 모습을 확인해보세요</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-store"></i>
+                        <p>깔끔한 매장 내부</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-fruit-basket"></i>
+                        <p>다양한 과일 진열</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-truck"></i>
+                        <p>신선한 배송</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-users"></i>
+                        <p>친절한 직원들</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">연락처</h2>
+                <p class="section-subtitle">언제든지 방문해주세요</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>주소</h4>
+                            <p>서울특별시 강남구 과일로 123<br>신선과일시장 1층</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>전화번호</h4>
+                            <p>02-1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>운영시간</h4>
+                            <p>월-일: 오전 6시 - 오후 10시</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>이메일</h4>
+                            <p>info@freshmarket.co.kr</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-container">
+                        <div class="map-header">
+                            <h4>Fresh Market 위치</h4>
+                            <p>서울특별시 강남구 과일로 123</p>
+                        </div>
+                        <div class="map-content">
+                            <div class="map-roads">
+                                <div class="road horizontal road-1"></div>
+                                <div class="road horizontal road-2"></div>
+                                <div class="road horizontal road-3"></div>
+                                <div class="road vertical road-4"></div>
+                                <div class="road vertical road-5"></div>
+                                <div class="road vertical road-6"></div>
+                            </div>
+                            <div class="map-buildings">
+                                <div class="building building-1"></div>
+                                <div class="building building-2"></div>
+                                <div class="building building-3"></div>
+                                <div class="building building-4"></div>
+                                <div class="building building-5"></div>
+                                <div class="building building-6"></div>
+                                <div class="building building-7"></div>
+                                <div class="building building-8"></div>
+                            </div>
+                            <div class="map-park">
+                                <div class="park-trees">
+                                    <div class="tree tree-1">🌳</div>
+                                    <div class="tree tree-2">🌳</div>
+                                    <div class="tree tree-3">🌳</div>
+                                    <div class="tree tree-4">🌳</div>
+                                </div>
+                            </div>
+                            <div class="map-marker">
+                                <div class="marker-pin">📍</div>
+                                <div class="marker-label">Fresh Market</div>
+                            </div>
+                            <div class="map-legend">
+                                <div class="legend-item">
+                                    <div class="legend-color road-color"></div>
+                                    <span>도로</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color building-color"></div>
+                                    <span>건물</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color park-color"></div>
+                                    <span>공원</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-apple-alt"></i>
+                        <span>Fresh Market</span>
+                    </div>
+                    <p>신선한 과일로 건강한 하루를 시작하세요</p>
+                </div>
+                <div class="footer-section">
+                    <h4>빠른 링크</h4>
+                    <ul>
+                        <li><a href="#home">홈</a></li>
+                        <li><a href="#about">소개</a></li>
+                        <li><a href="#products">상품</a></li>
+                        <li><a href="#contact">연락처</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>연락처</h4>
+                    <p>서울특별시 강남구 과일로 123</p>
+                    <p>02-1234-5678</p>
+                    <p>info@freshmarket.co.kr</p>
+                </div>
+                <div class="footer-section">
+                    <h4>소셜 미디어</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Fresh Market. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
